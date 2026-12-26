@@ -1,0 +1,6 @@
+{
+  "name": "AI Sales Prediction System",
+  "description": "Interactive machine learning sales forecasting workbench with trend decomposition, model comparison, product and regional analytics, CSV upload, and exportable academic internship reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
